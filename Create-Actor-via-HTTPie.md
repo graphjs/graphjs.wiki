@@ -10,3 +10,13 @@ X-Powered-By: React/alpha
 
 "40a26c0123394d50879fbbb4cabb7708"
 ```
+
+
+or by:
+
+```javascript
+var phonetworks = require('pho-js-client');
+var api = new phonetworks.DefaultApi();
+var callback = function(error, data, response) { console.log(data); };
+api.makeActor({param1: "cokgizli"}, callback);
+```
