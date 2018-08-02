@@ -1,1 +1,1 @@
-.disable-selection: to disable element highlighting.
+.disable-selection: to disable element highlighting. See lib/styles/components/group-header.less
