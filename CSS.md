@@ -1,0 +1,1 @@
+.disable-selection: to disable element highlighting.
