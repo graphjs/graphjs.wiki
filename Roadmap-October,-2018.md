@@ -7,6 +7,7 @@
 ## 1.6
 * Single Sign-on Authentication
 * Customizable Authentication Adapter
+* Customizable fields (phone number/address etc.) for user profiles.
 
 ## 1.7
 * Cron Backups
