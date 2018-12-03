@@ -1,0 +1,1 @@
+`type` attribute is removed from `<auth>` and `<auth-state>` tags. Use `box` attribute instead. `type="inline"` is replaced with `box="disabled"`. The use of `type="standalone"` is no longer necessary and similar functionality comes as default.
