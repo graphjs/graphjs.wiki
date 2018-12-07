@@ -1,1 +1,2 @@
 * `type` attribute is removed from `<auth>` and `<auth-state>` tags. Use `box` attribute instead. `type="inline"` is replaced with `box="disabled"`. The use of `type="standalone"` is no longer necessary and similar functionality comes as default.
+* `theme` attribute is removed from `<auth>` and `<auth-state>` tags. The use of `type="color"` is no longer necessary as boxes can have predefined background colors.
